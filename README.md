@@ -125,8 +125,7 @@ I am passionate about exploring emerging technologies, developing practical tech
 
 </td>
     <td width="35%" align="center" valign="middle">
-      <img
-        src="./assets/profile.webp"
+      <img src="./profile.webp" width="100%" alt="Vinay LS"/>
         width="100%"
         alt="Vinay LS Professional Profile Photo"
       />
