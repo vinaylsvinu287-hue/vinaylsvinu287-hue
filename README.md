@@ -124,17 +124,13 @@ I am passionate about exploring emerging technologies, developing practical tech
 - ⚡ Fun fact: I enjoy earning technical certifications, exploring new technologies and participating in competitions.
 
 </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="./profile.webp" width="100%" alt="Vinay LS"/>
-        width="100%"
-        alt="Vinay LS Professional Profile Photo"
-      />
-      <br/>
-      <b>VINAY LS</b>
-      <br/>
-      <sub>Building Today, Engineering Tomorrow</sub>
-    </td>
-  </tr>
+<td width="35%" align="center" valign="middle">
+  <img src="./profile.webp" width="100%" alt="Vinay LS Professional Profile Photo" />
+  <br/>
+  <b>VINAY LS</b>
+  <br/>
+  <sub>Building Today, Engineering Tomorrow</sub>
+</td>
 </table>
 
 <br/>
